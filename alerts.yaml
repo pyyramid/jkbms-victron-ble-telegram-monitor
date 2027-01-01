@@ -1,0 +1,41 @@
+# Пороги алертів і попереджень (LiFePO4 8S / 24V). Міняти тільки тут.
+# Alert and warning thresholds (LiFePO4 8S / 24V). Edit values only here.
+substitutions:
+
+  # --- Алерти в Telegram: спрацювання / скидання | Telegram alerts: trigger / reset ---
+  al_delta_on: '0.10'     # розбаланс комірок, В / cell imbalance (delta), V
+  al_delta_off: '0.06'
+  al_temp_on: '40'        # температура АКБ, °C / battery temperature, °C
+  al_temp_off: '37'
+  al_mos_on: '70'         # температура плати BMS, °C / BMS board (MOSFET) temperature, °C
+  al_mos_off: '60'
+  al_cold_on: '0'         # холодний заряд, °C / cold charging, °C
+  al_cold_off: '3'
+  al_bms_lost_s: '180'    # немає зв’язку з JK BMS, с / JK BMS connection lost, s
+  al_mppt_lost_s: '300'   # немає даних MPPT, с / MPPT data lost, s
+
+  # --- Напруга комірок: спрацювання / скидання | Cell voltage: trigger / reset ---
+  al_cell_low_on: '2.88'   # В / V
+  al_cell_low_off: '3.00'
+  al_cell_crit_on: '2.85'
+  al_cell_crit_off: '2.95'
+  al_cell_high_on: '3.60'  # запас перед жорстким відсіченням BMS (3.65 В) / margin before hard BMS cutoff (3.65 V)
+  al_cell_high_off: '3.55'
+
+  # --- Струм і температура (тільки повідомлення) | Current and temperature (notifications only) ---
+  al_charge_a: '120'       # А / A
+  al_discharge_a: '80'
+  al_charge_tmax: '45'     # °C (безпечна межа заряду LiFePO4) / °C (safe LiFePO4 charging limit)
+  al_discharge_tmax: '55'
+  al_discharge_tmin: '-15'
+
+  # --- Попередження у звіті статусу (узгоджені з алертами) | Status report warnings (aligned with alerts) ---
+  warn_cell_low: '2.88'    # В / V
+  warn_cell_crit: '2.85'   # В / V
+  warn_cell_high: '3.60'   # В / V
+  warn_delta: '0.10'       # В / V
+  warn_temp: '40'          # °C
+  warn_charge_temp: '45'   # °C
+  warn_mos: '60'           # °C
+  warn_discharge_a: '50'   # А / A
+  warn_cold: '0'           # °C
