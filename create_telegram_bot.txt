@@ -12,3 +12,18 @@
    не показуйте — це ключ керування вашим ботом.
    
 (На цьому етапі бот уже існує в месенджері, але ще не вміє відповідати).
+
+Registering a Bot in Telegram
+
+1. Open Telegram and search for the official bot, @BotFather
+(make sure to check for the blue verification checkmark).
+2. Click "Start" or send the command `/start`.
+3. Send the command `/newbot` to create a new bot.
+4. Enter a name for your bot (this will be displayed in your chat list, e.g., "My Assistant").
+5. Enter a username for the bot — it must be unique, written using Latin characters,
+and must end with "bot" (e.g., `my_helper_2026_bot`).
+6. In response, @BotFather will send a message containing an API Token (it will look something like this:
+`4444444444:ghfhfhzdgshthzzdgEr4rszdgsrrgs`). Save this token and do not
+share it with anyone — it is the key used to control your bot.
+
+(At this stage, the bot already exists in the messenger, but it cannot yet respond to messages.)
